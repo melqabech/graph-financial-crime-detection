@@ -1,0 +1,11 @@
+question,model,from,to,delta_test_pr_auc,delta_test_f1
+Q2 structure du graphe,random_forest,LF (locales),LF + structure,9.553399487172154e-05,-0.04755123619474999
+Q2 agrégats de voisinage,random_forest,LF + structure,LF + structure + voisinage,0.014760820081065162,0.07880371674593167
+Q2 agrégats Elliptic,random_forest,LF (locales),AF (locales + agrégats Elliptic),0.008115742937403914,-0.113819823546494
+Q2 graphe au-delà d'AF,random_forest,AF (locales + agrégats Elliptic),AF + structure + voisinage,0.00791927138584636,0.13040698373973614
+Q2 risque des voisins,random_forest,AF + structure + voisinage,AF + graphe + risque des voisins,0.007418981327415031,0.022603985806932347
+Q2 structure du graphe,lightgbm,LF (locales),LF + structure,-0.000803417742488377,0.018970605571567378
+Q2 agrégats de voisinage,lightgbm,LF + structure,LF + structure + voisinage,0.017960146768667196,0.03695416671984997
+Q2 agrégats Elliptic,lightgbm,LF (locales),AF (locales + agrégats Elliptic),0.021706971639902428,0.045698059459481244
+Q2 graphe au-delà d'AF,lightgbm,AF (locales + agrégats Elliptic),AF + structure + voisinage,0.002078112426890266,0.015597934201688535
+Q2 risque des voisins,lightgbm,AF + structure + voisinage,AF + graphe + risque des voisins,0.0048824648100436185,-0.0034526612815086732

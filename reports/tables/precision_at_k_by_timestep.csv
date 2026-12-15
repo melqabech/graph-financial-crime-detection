@@ -1,0 +1,31 @@
+time_step,model,p@20,p@50
+35,lightgbm | AF + graphe + risque des voisins,1.0,1.0
+35,logistique | AF (locales + agrégats Elliptic),0.9,0.78
+36,lightgbm | AF + graphe + risque des voisins,1.0,0.66
+36,logistique | AF (locales + agrégats Elliptic),0.35,0.3
+37,lightgbm | AF + graphe + risque des voisins,1.0,0.72
+37,logistique | AF (locales + agrégats Elliptic),0.75,0.5
+38,lightgbm | AF + graphe + risque des voisins,1.0,1.0
+38,logistique | AF (locales + agrégats Elliptic),0.7,0.8
+39,lightgbm | AF + graphe + risque des voisins,1.0,1.0
+39,logistique | AF (locales + agrégats Elliptic),0.7,0.54
+40,lightgbm | AF + graphe + risque des voisins,1.0,1.0
+40,logistique | AF (locales + agrégats Elliptic),0.6,0.6
+41,lightgbm | AF + graphe + risque des voisins,1.0,1.0
+41,logistique | AF (locales + agrégats Elliptic),0.5,0.54
+42,lightgbm | AF + graphe + risque des voisins,1.0,1.0
+42,logistique | AF (locales + agrégats Elliptic),0.7,0.76
+43,lightgbm | AF + graphe + risque des voisins,0.1,0.08
+43,logistique | AF (locales + agrégats Elliptic),0.0,0.0
+44,lightgbm | AF + graphe + risque des voisins,0.05,0.04
+44,logistique | AF (locales + agrégats Elliptic),0.05,0.02
+45,lightgbm | AF + graphe + risque des voisins,0.0,0.0
+45,logistique | AF (locales + agrégats Elliptic),0.05,0.02
+46,lightgbm | AF + graphe + risque des voisins,0.05,0.02
+46,logistique | AF (locales + agrégats Elliptic),0.05,0.04
+47,lightgbm | AF + graphe + risque des voisins,0.0,0.02
+47,logistique | AF (locales + agrégats Elliptic),0.0,0.02
+48,lightgbm | AF + graphe + risque des voisins,0.25,0.46
+48,logistique | AF (locales + agrégats Elliptic),0.45,0.38
+49,lightgbm | AF + graphe + risque des voisins,0.05,0.16
+49,logistique | AF (locales + agrégats Elliptic),0.1,0.12
