@@ -75,6 +75,7 @@ Les 100 transactions les mieux classées de la période de test sont toutes illi
    - Un classifieur distingue les transactions illicites d'avant et d'après la rupture avec une AUC de 0,92 : c'est un **nouveau schéma**, pas du bruit.
    - Les fenêtres glissantes et la pondération décroissante ne changent rien, puisque le passé ne contient pas ce schéma.
    - **Seul le réentraînement à chaque période**, en supposant les étiquettes connues avec un délai d'une période, améliore la PR-AUC (0,88 contre 0,79). Il rétablit aussi la Precision@20 sur les périodes 48 et 49 (0,95 et 1,00).
+   - Il ne résout pas la rupture pour autant : au seuil retenu, le F1 des périodes 43 à 49 reste de 0,06 (contre 0,03 sans réentraînement). Le gain porte sur le classement des premières alertes, pas sur la détection d'ensemble.
    - En exploitation, cela plaide pour une **boucle de retour des enquêteurs** et une surveillance de la dérive plutôt que pour un modèle figé.
 4. **L'approche non supervisée est trompeuse ici.** L'Isolation Forest classe les transactions illicites comme *plus normales* que les licites (ROC-AUC 0,18). Les transactions licites atypiques, par exemple celles des plateformes d'échange, dominent les anomalies. Une alerte « anomalie » ne vaut pas soupçon de blanchiment.
 5. **Communautés (Louvain)** :
